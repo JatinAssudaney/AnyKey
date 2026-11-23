@@ -26,6 +26,7 @@
     "lint:text": "node scripts/no-em-dash.ts",
     "lint:presets": "node scripts/check-presets.ts",
     "lint:locales": "node scripts/check-locales.ts",
+    "store:rank": "node scripts/store-rank.ts",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:e2e": "wxt build && playwright test",

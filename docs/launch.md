@@ -121,20 +121,22 @@ Languages: Spanish, German, Hindi and Simplified Chinese, with English as the de
 - [x] Decide when to ask for a rating, then build it: at most twice, dismissible, after several successful shortcuts or hints, with nothing offered in return (the store's policy bans incentivized reviews).
 - [x] Bump to 1.0.3, update the README's line on languages, `pnpm zip`, upload, and paste each language's description into the dashboard. Live by 10 November 2026.
 
-Search ranks before the new title (9 November 2026, US, signed out, 19 users, 2 ratings). Run them again 14 days after 1.0.3 is public:
+Search ranks (US, signed out), before the new title (9 November 2026, 19 users, 2 ratings) and 11 days after 1.0.3 went public (21 November 2026, 28 users, 2 ratings). `pnpm store:rank` checks them again; run it 14 days after each listing change:
 
-| Search | Rank |
-|---|---|
-| anykey | 1 |
-| shortcut keys website | 5 |
-| keyboard shortcuts for any website | 6 |
-| link hints | 7 |
-| keyboard shortcuts | 57 |
-| keyboard shortcut | 65 |
-| keyboard navigation | 89 |
-| custom keyboard shortcuts | below about 430 |
-| browse without mouse | below about 430 |
-| mouse free browsing, vim keyboard, vimium | not listed |
+| Search | 9 Nov | 21 Nov |
+|---|---|---|
+| anykey | 1 | 1 |
+| shortcut keys website | 5 | 4 |
+| keyboard shortcuts for any website | 6 | 6 |
+| link hints | 7 | 8 |
+| keyboard shortcuts | 57 | 39 |
+| keyboard shortcut | 65 | 49 |
+| keyboard navigation | 89 | 63 |
+| custom keyboard shortcuts | below about 430 | 6 |
+| browse without mouse | below about 430 | not in the first 60 |
+| mouse free browsing, vim keyboard, vimium | not listed | not listed |
+
+"custom keyboard shortcuts" is the phrase the new title added. On 21 November the store stopped loading results after about 60 for the searches AnyKey isn't in.
 
 After that check, one change per release, 14 days apart, so each result can be told apart:
 
