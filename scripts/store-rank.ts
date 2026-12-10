@@ -39,8 +39,8 @@ const listedIds = () =>
 
 await page.goto(`https://chromewebstore.google.com/detail/${ID}?hl=en&gl=US`);
 const body = await page.locator('body').innerText();
-const users = /([\d,]+) users/.exec(body)?.[1] ?? '?';
-const ratings = /([\d,]+) ratings?/.exec(body)?.[1] ?? '0';
+const users = /([\d,]+)\s+users/.exec(body)?.[1] ?? '?';
+const ratings = /([\d,]+)\s+ratings?/.exec(body)?.[1] ?? '0';
 console.log(`${users} users, ${ratings} ratings\n`);
 
 for (const search of searches) {

@@ -121,22 +121,22 @@ Languages: Spanish, German, Hindi and Simplified Chinese, with English as the de
 - [x] Decide when to ask for a rating, then build it: at most twice, dismissible, after several successful shortcuts or hints, with nothing offered in return (the store's policy bans incentivized reviews).
 - [x] Bump to 1.0.3, update the README's line on languages, `pnpm zip`, upload, and paste each language's description into the dashboard. Live by 10 November 2026.
 
-Search ranks (US, signed out), before the new title (9 November 2026, 19 users, 2 ratings), 11 days after 1.0.3 went public (21 November 2026, 28 users, 2 ratings), 16 days after (26 November 2026, 33 users, 2 ratings), 18 days after (28 November 2026, 38 users, 2 ratings) and 26 days after (6 December 2026, 47 users, 2 ratings). `pnpm store:rank` checks them again; run it 14 days after each listing change:
+Search ranks (US, signed out), before the new title (9 November 2026, 19 users, 2 ratings), 11 days after 1.0.3 went public (21 November 2026, 28 users, 2 ratings), 16 days after (26 November 2026, 33 users, 2 ratings), 18 days after (28 November 2026, 38 users, 2 ratings) 26 days after (6 December 2026, 47 users, 2 ratings) and 31 days after (11 December 2026, 50 users, 2 ratings). `pnpm store:rank` checks them again; run it 14 days after each listing change:
 
-| Search | 9 Nov | 21 Nov | 26 Nov | 28 Nov | 6 Dec |
-|---|---|---|---|---|---|
-| anykey | 1 | 1 | 1 | 1 | 1 |
-| shortcut keys website | 5 | 4 | 7 | 5 | 4 |
-| keyboard shortcuts for any website | 6 | 6 | 6 | 6 | 3 |
-| link hints | 7 | 8 | 14 | 11 | 6 |
-| keyboard shortcuts | 57 | 39 | 52 | 44 | 30 |
-| keyboard shortcut | 65 | 49 | 72 | 62 | 32 |
-| keyboard navigation | 89 | 63 | 86 | 78 | 46 |
-| custom keyboard shortcuts | below about 430 | 6 | 9 | 6 | 4 |
-| browse without mouse | below about 430 | not in the first 60 | not in the first 10 | not checked | not checked |
-| mouse free browsing, vim keyboard, vimium | not listed | not listed | not listed | not checked | not checked |
+| Search | 9 Nov | 21 Nov | 26 Nov | 28 Nov | 6 Dec | 11 Dec |
+|---|---|---|---|---|---|---|
+| anykey | 1 | 1 | 1 | 1 | 1 | 1 |
+| shortcut keys website | 5 | 4 | 7 | 5 | 4 | 4 |
+| keyboard shortcuts for any website | 6 | 6 | 6 | 6 | 3 | 5 |
+| link hints | 7 | 8 | 14 | 11 | 6 | 7 |
+| keyboard shortcuts | 57 | 39 | 52 | 44 | 30 | 31 |
+| keyboard shortcut | 65 | 49 | 72 | 62 | 32 | 33 |
+| keyboard navigation | 89 | 63 | 86 | 78 | 46 | 50 |
+| custom keyboard shortcuts | below about 430 | 6 | 9 | 6 | 4 | 5 |
+| browse without mouse | below about 430 | not in the first 60 | not in the first 10 | not checked | not checked | not checked |
+| mouse free browsing, vim keyboard, vimium | not listed | not listed | not listed | not checked | not checked | not checked |
 
-"custom keyboard shortcuts" is the phrase the new title added. For the searches AnyKey isn't in, the store stops loading results early (after 10 to about 80), so those can't be measured. The 21 November ranks were a peak: by 26 November the broad searches had fallen back close to 9 November, while "custom keyboard shortcuts" held in the top 10, so the new title's gain is the one that lasted. By 28 November every search had climbed back part of the way, and "custom keyboard shortcuts" was at 6 again: ranks swing several places in a few days, so judge a change by the trend over several checks. On 6 December every search was at its best yet, the broad ones about twice as high as on 9 November, with users up from 19 to 47 and no new ratings: the climb follows installs.
+"custom keyboard shortcuts" is the phrase the new title added. For the searches AnyKey isn't in, the store stops loading results early (after 10 to about 80), so those can't be measured. The 21 November ranks were a peak: by 26 November the broad searches had fallen back close to 9 November, while "custom keyboard shortcuts" held in the top 10, so the new title's gain is the one that lasted. By 28 November every search had climbed back part of the way, and "custom keyboard shortcuts" was at 6 again: ranks swing several places in a few days, so judge a change by the trend over several checks. On 6 December every search was at its best yet, the broad ones about twice as high as on 9 November, with users up from 19 to 47 and no new ratings: the climb follows installs. By 11 December they had held there, within the usual few places of day-to-day swing, as users grew more slowly (47 to 50).
 
 After that check, one change per release, 14 days apart, so each result can be told apart:
 
